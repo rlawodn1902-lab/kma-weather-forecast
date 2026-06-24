@@ -1,0 +1,21 @@
+{
+  "name": "weather-remotion",
+  "version": "1.0.0",
+  "description": "기상청 날씨 예보 영상 - Remotion",
+  "scripts": {
+    "studio":  "npx remotion studio src/index.ts",
+    "render":  "npx remotion render src/index.ts WeatherForecast out/weather.mp4",
+    "render:fhd": "npx remotion render src/index.ts WeatherForecast out/weather_fhd.mp4 --props props.json"
+  },
+  "dependencies": {
+    "react":                   "^18.2.0",
+    "react-dom":               "^18.2.0",
+    "remotion":                "^4.0.0",
+    "@remotion/cli":           "^4.0.0",
+    "@remotion/google-fonts":  "^4.0.0"
+  },
+  "devDependencies": {
+    "@types/react":  "^18.2.0",
+    "typescript":    "^5.0.0"
+  }
+}
